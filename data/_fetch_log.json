@@ -1,58 +1,58 @@
 {
- "checked": "2026-12-03 07:15",
+ "checked": "2026-12-03 17:24",
  "tables": {
   "permit": {
    "tbl": "DT_MLTM_1952",
-   "rows": 10359,
+   "rows": 10401,
    "first": "200701",
-   "latest": "202609",
-   "전국_total": 25938,
-   "전국_small": 978,
+   "latest": "202610",
+   "전국_total": 28005,
+   "전국_small": 1290,
    "smallFrom": "200701"
   },
   "sale": {
    "tbl": "DT_MLTM_5557",
-   "rows": 3297,
+   "rows": 3316,
    "first": "201301",
-   "latest": "202609",
-   "전국_total": 19751,
+   "latest": "202610",
+   "전국_total": 28545,
    "전국_small": null,
    "smallFrom": null
   },
   "complete": {
    "tbl": "DT_MLTM_5374",
-   "rows": 8308,
+   "rows": 8350,
    "first": "201007",
-   "latest": "202609",
-   "전국_total": 18449,
-   "전국_small": 1373,
+   "latest": "202610",
+   "전국_total": 15074,
+   "전국_small": 2067,
    "smallFrom": "201007"
   },
   "start": {
    "tbl": "DT_MLTM_5388",
-   "rows": 8183,
+   "rows": 8225,
    "first": "201101",
-   "latest": "202609",
-   "전국_total": 16046,
-   "전국_small": 2653,
+   "latest": "202610",
+   "전국_total": 24920,
+   "전국_small": 1125,
    "smallFrom": "201101"
   },
   "unsold": {
    "tbl": "DT_MLTM_2080",
-   "rows": 33994,
+   "rows": 34120,
    "first": "200701",
-   "latest": "202609",
-   "전국_total": 65941,
-   "전국_small": 1645,
+   "latest": "202610",
+   "전국_total": 67412,
+   "전국_small": 1583,
    "smallFrom": "202111"
   },
   "unsold_after": {
    "tbl": "DT_MLTM_5328",
-   "rows": 26630,
+   "rows": 26749,
    "first": "200701",
-   "latest": "202609",
-   "전국_total": 27549,
-   "전국_small": 1624,
+   "latest": "202610",
+   "전국_total": 27545,
+   "전국_small": 1567,
    "smallFrom": "202111"
   }
  }
